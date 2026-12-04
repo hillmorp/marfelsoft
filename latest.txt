@@ -1,5 +1,5 @@
 # имя версия sha256 ссылка — отсюда программы узнают о новой версии
-marfelcore 0.3.0 7ef613eaa7d0d5da1c633ef27e2dda28517aaa89c23ed794a6894df4e91babcf https://github.com/hillmorp/marfelsoft/releases/download/marfelcore-v0.3.0/marfelcore.exe
+marfelcore 0.3.1 59fdb1e424721c85159fa7112026d6ac32a53acec427cc9abb80f1798a1a1d56 https://github.com/hillmorp/marfelsoft/releases/download/marfelcore-v0.3.1/marfelcore.exe
 marfeldrop 0.2.6 0155eff82321183ceee138805602eaafb84fa275d38b63c943fbecad20b3caa5 https://github.com/hillmorp/marfelsoft/releases/download/marfeldrop-v0.2.6/marfeldrop.exe
 marfelengine 0.3.0 e4ed28fc4dbb9467f89b1d82472761f67f88d81af5590d4ac2872af1a0cb5f05 https://github.com/hillmorp/marfelsoft/releases/download/marfelengine-v0.3.0/marfelengine.exe
 marfelpad 1.2.1 9fbbb130eca783b5b8c407af9fd22aa8f9aac43bf805b73ef99f997dfecc4856 https://github.com/hillmorp/marfelsoft/releases/download/marfelpad-v1.2.1/marfelpad.exe
