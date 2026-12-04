@@ -9,7 +9,7 @@
 | **marfelcore** | Подсветка и вентиляторы | 🔴 только через разработчика | 0.3.0 | [marfelcore.exe](https://github.com/hillmorp/marfelsoft/releases/download/marfelcore-v0.3.0/marfelcore.exe) |
 | **marfelpad** | Звуковая панель для микрофона | 🟢 шанс высокий | 1.2.0 | [marfelpad.exe](https://github.com/hillmorp/marfelsoft/releases/download/marfelpad-v1.2.0/marfelpad.exe) |
 | **marfeldrop** | Сжатие и конвертация файлов | 🟢 шанс высокий | 0.2.5 | [marfeldrop.exe](https://github.com/hillmorp/marfelsoft/releases/download/marfeldrop-v0.2.5/marfeldrop.exe) |
-| **marfelengine** | Живые обои (сцены и видео) | 🟢 шанс высокий | 0.2.1 | [marfelengine.exe](https://github.com/hillmorp/marfelsoft/releases/download/marfelengine-v0.2.1/marfelengine.exe) |
+| **marfelengine** | Живые обои (сцены, видео, веб) | 🟢 шанс высокий | 0.3.0 | [marfelengine.exe](https://github.com/hillmorp/marfelsoft/releases/download/marfelengine-v0.3.0/marfelengine.exe) |
 
 «Только через разработчика» значит: marfelcore знает лишь железо автора. На другом компьютере он, скорее всего, ничего не найдёт, пока автор не добавит поддержку по файлу диагностики (см. ниже).
 
@@ -34,13 +34,15 @@
 
 ## marfelengine
 
-Ставит обои Wallpaper Engine (сцены и видео) на рабочий стол. Пока обои не видно (игра на весь экран, развёрнутое окно, батарея), не грузит ни процессор, ни видеокарту. Сидит в трее.
+Ставит обои Wallpaper Engine (сцены, видео и веб-обои) на рабочий стол. Пока обои не видно (игра на весь экран, развёрнутое окно, батарея), не грузит ни процессор, ни видеокарту. Сидит в трее.
 
 - Обои из подписок мастерской Steam появляются в списке сами. Кнопка «Сохранить из Steam» копирует их в папку программы, чтобы они не пропали после отписки. Свои обои добавляются папкой или zip-архивом.
-- При первом запуске докачивает общие шейдеры (около 43 МБ), если не найдёт установленный Wallpaper Engine.
+- При первом запуске докачивает общие шейдеры (около 43 МБ), если не найдёт установленный Wallpaper Engine. Видео-обои работают и без Wallpaper Engine.
 - Скачивание по ссылке из мастерской: нужны запущенный Steam и установленный Wallpaper Engine.
-- Не работают веб-обои, обои-приложения и GIF. Часть сцен выглядит не один в один.
+- Отдельно ставить Visual C++ Redistributable не нужно. На Windows N для видео нужен Media Feature Pack.
+- Не работают обои-приложения и GIF. Часть сцен выглядит не один в один.
 - Нужна видеокарта с OpenGL 3.3.
+- Лицензии сторонних библиотек — в окне настроек («О программе») и в файле `THIRD-PARTY-LICENSES.marfelengine.txt` этого репозитория. Веса нейросети MMS_FA, которые караоке докачивает отдельно, — только для некоммерческого использования.
 
 ## Автообновление
 
